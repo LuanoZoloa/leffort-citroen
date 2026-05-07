@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tomamos tu Usado | Citroën L'effort · Mar del Plata</title>
+<meta name="description" content="Tasación rápida y justa de tu vehículo usado. Usalo como parte de pago de tu nuevo Citroën 0KM.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<style>
+.usado-layout{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start;}
+.usado-form-card{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--r-l);padding:48px;position:relative;}
+.usado-form-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--red),transparent);border-radius:var(--r-l) var(--r-l) 0 0;}
+.usado-form-card h3{font-family:var(--fd);font-size:26px;font-weight:800;margin-bottom:8px;}
+.usado-form-card>p{font-size:14px;color:var(--tx-2);margin-bottom:28px;line-height:1.6;}
+.usado-form{display:flex;flex-direction:column;gap:16px;}
+.usado-form .btn-red{width:100%;justify-content:center;padding:16px;font-size:15px;margin-top:4px;}
+.usado-info h3{font-family:var(--fd);font-size:26px;font-weight:800;margin-bottom:16px;}
+.usado-info>p{font-size:15px;color:var(--tx-2);line-height:1.7;margin-bottom:32px;}
+.usado-steps{display:flex;flex-direction:column;gap:20px;}
+.usado-step{display:flex;gap:16px;align-items:flex-start;padding:20px;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--r);transition:all var(--t);}
+.usado-step:hover{border-color:var(--border-h);}
+.usado-step-n{width:44px;height:44px;flex-shrink:0;background:var(--red-glow);border-radius:12px;display:flex;align-items:center;justify-content:center;font-family:var(--fd);font-size:18px;font-weight:800;color:var(--red);}
+.usado-step h4{font-size:14px;font-weight:700;margin-bottom:4px;}
+.usado-step p{font-size:13px;color:var(--tx-3);line-height:1.5;}
+@media(max-width:768px){.usado-layout{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+<nav class="nav" id="nav"><div class="nav-inner"><a href="index.html" class="nav-logo"><svg viewBox="0 0 40 32" fill="none"><path d="M20 0L40 12L20 24L0 12Z" fill="#C8102E" opacity=".9"/><path d="M20 8L40 20L20 32L0 20Z" fill="#C8102E" opacity=".45"/></svg><span class="nav-logo-text">CITROËN <span>L'EFFORT</span></span></a><div class="nav-links"><a href="index.html">Inicio</a><a href="modelos.html">Modelos</a><a href="financiacion.html">Financiación</a><a href="usado.html" class="active">Tu usado</a><a href="nosotros.html">Nosotros</a><a href="contacto.html">Contacto</a><a href="https://wa.me/542234491191?text=Hola!%20Quiero%20tasar%20mi%20usado" class="nav-wa" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>WhatsApp</a></div><button class="nav-toggle" id="navToggle" aria-label="Menú"><span></span><span></span><span></span></button></div></nav>
+<div class="mobile-menu" id="mobileMenu"><a href="index.html">Inicio</a><a href="modelos.html">Modelos</a><a href="financiacion.html">Financiación</a><a href="usado.html" class="active">Tu usado</a><a href="nosotros.html">Nosotros</a><a href="contacto.html">Contacto</a></div>
+
+<section class="page-hero"><div class="container"><div class="breadcrumb"><a href="index.html">Inicio</a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg><span>Tomamos tu usado</span></div><div class="section-label">Tu usado como parte de pago</div><h1 class="section-title">Tomamos tu usado<br>y te damos la <em>mejor tasación</em></h1><p class="section-sub">Completá los datos de tu vehículo y un asesor te contacta con la mejor oferta. Todas las marcas.</p></div></section>
+
+<section class="section"><div class="container"><div class="usado-layout">
+  <div class="usado-form-card rv">
+    <h3>Cotizá tu vehículo</h3>
+    <p>Completá el formulario y te contactamos por WhatsApp con la tasación en menos de 24 hs.</p>
+    <div class="usado-form">
+      <div class="form-group"><label class="form-label">Marca</label><select class="form-select" id="marca"><option value="" disabled selected>Seleccioná la marca</option><option>Citroën</option><option>Chevrolet</option><option>Fiat</option><option>Ford</option><option>Honda</option><option>Hyundai</option><option>Nissan</option><option>Peugeot</option><option>Renault</option><option>Toyota</option><option>Volkswagen</option><option>Otra marca</option></select></div>
+      <div class="form-group"><label class="form-label">Modelo</label><input type="text" class="form-input" id="modelo" placeholder="Ej: Corolla, Gol, Cronos..."></div>
+      <div class="form-group"><label class="form-label">Año</label><select class="form-select" id="anio"><option value="" disabled selected>Seleccioná el año</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option><option>2020</option><option>2019</option><option>2018</option><option>2017</option><option>2016</option><option>2015 o anterior</option></select></div>
+      <div class="form-group"><label class="form-label">Kilómetros (aprox)</label><input type="text" class="form-input" id="km" placeholder="Ej: 45.000"></div>
+      <button class="btn-red" onclick="cotizarUsado()"><svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>Cotizar mi usado</button>
+    </div>
+  </div>
+  <div class="usado-info rv" style="transition-delay:.15s">
+    <h3>¿Cómo funciona?</h3>
+    <p>Aceptamos todas las marcas y modelos. Tu vehículo se tasa a valor de mercado y lo podés usar como parte de pago de cualquier 0KM Citroën.</p>
+    <div class="usado-steps">
+      <div class="usado-step"><div class="usado-step-n">1</div><div><h4>Completá los datos</h4><p>Marca, modelo, año y kilómetros de tu vehículo actual</p></div></div>
+      <div class="usado-step"><div class="usado-step-n">2</div><div><h4>Te contactamos</h4><p>Un asesor te escribe por WhatsApp con la tasación estimada</p></div></div>
+      <div class="usado-step"><div class="usado-step-n">3</div><div><h4>Evaluación presencial</h4><p>Coordinamos para ver tu vehículo y confirmar el valor</p></div></div>
+      <div class="usado-step"><div class="usado-step-n">4</div><div><h4>Parte de pago</h4><p>Usalo como anticipo de tu 0KM. Así de fácil.</p></div></div>
+    </div>
+  </div>
+</div></div></section>
+
+<footer class="footer"><div class="container"><div class="footer-grid"><div class="footer-brand"><h3>CITROËN <span>L'EFFORT</span></h3><p>Concesionario Oficial Citroën en Mar del Plata y Costa Atlántica.</p><div class="footer-social"><a href="https://www.instagram.com/citroenleffortmdq/" target="_blank" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/Citroenleffortmdq/" target="_blank" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a></div></div><div class="footer-col"><h4>Secciones</h4><ul><li><a href="modelos.html">Modelos 0KM</a></li><li><a href="financiacion.html">Financiación</a></li><li><a href="usado.html">Tomamos tu usado</a></li><li><a href="nosotros.html">Sobre nosotros</a></li><li><a href="contacto.html">Contacto</a></li></ul></div><div class="footer-col"><h4>Contacto</h4><div class="footer-contact-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.12.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0122 16.92z"/></svg><span>(0223) 449-1191</span></div><div class="footer-contact-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Av. Constitución 7656<br>Mar del Plata, BA</span></div></div><div class="footer-col"><h4>Horarios</h4><div class="footer-contact-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span>Lun a Vie: 09 – 18 hs<br>Sáb: 09 – 13 hs<br>Dom: Cerrado</span></div></div></div><div class="footer-bottom"><p>&copy; 2026 Citroën L'effort · Concesionario Oficial</p><p><a href="https://citroenleffort.com.ar" target="_blank" style="color:var(--tx-3)">citroenleffort.com.ar</a></p></div></div></footer>
+<a href="https://wa.me/542234491191?text=Hola!%20Quiero%20tasar%20mi%20usado" class="float-wa" target="_blank" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+<script>
+document.querySelectorAll('.rv').forEach(el=>{new IntersectionObserver(([e])=>{if(e.isIntersecting)el.classList.add('v')},{threshold:.1,rootMargin:'0px 0px -40px 0px'}).observe(el)});
+const nav=document.getElementById('nav');window.addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>60));
+const tog=document.getElementById('navToggle'),mm=document.getElementById('mobileMenu');tog.addEventListener('click',()=>{tog.classList.toggle('active');mm.classList.toggle('active');document.body.style.overflow=mm.classList.contains('active')?'hidden':'';});
+function cotizarUsado(){const m=document.getElementById('marca').value,mo=document.getElementById('modelo').value,a=document.getElementById('anio').value,k=document.getElementById('km').value;let msg='Hola! Quiero cotizar mi usado';if(m)msg+=' marca '+m;if(mo)msg+=' modelo '+mo;if(a)msg+=' año '+a;if(k)msg+=' con '+k+' km';msg+='. ¿Pueden tasarlo?';window.open('https://wa.me/542234491191?text='+encodeURIComponent(msg),'_blank');}
+</script>
+</body>
+</html>

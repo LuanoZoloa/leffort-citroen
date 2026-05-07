@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Financiación | Citroën L'effort · Mar del Plata</title>
+<meta name="description" content="Financiá tu Citroën 0KM con planes oficiales. Cuotas fijas, aprobación rápida y asesoramiento personalizado.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<style>
+.plan-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-bottom:64px;}
+.plan-card{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--r-l);padding:40px 32px;transition:all var(--t);position:relative;}
+.plan-card:hover{border-color:var(--border-h);transform:translateY(-4px);}
+.plan-card.featured{border-color:rgba(200,16,46,0.3);}
+.plan-card.featured::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--red);border-radius:var(--r-l) var(--r-l) 0 0;}
+.plan-badge{display:inline-block;font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--red);background:var(--red-glow);padding:4px 12px;border-radius:50px;margin-bottom:16px;}
+.plan-card h3{font-family:var(--fd);font-size:22px;font-weight:800;margin-bottom:8px;}
+.plan-card>p{font-size:14px;color:var(--tx-2);line-height:1.6;margin-bottom:24px;}
+.plan-features{margin-bottom:28px;}
+.plan-feat{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--border);}
+.plan-feat:last-child{border-bottom:none;}
+.plan-feat svg{width:18px;height:18px;stroke:var(--red);flex-shrink:0;}
+.plan-feat span{font-size:13px;color:var(--tx-2);}
+.plan-card .btn-red{width:100%;justify-content:center;}
+.process-row{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative;margin-top:40px;}
+.process-row::before{content:'';position:absolute;top:36px;left:12.5%;right:12.5%;height:1px;background:linear-gradient(90deg,var(--red),rgba(200,16,46,0.2),rgba(200,16,46,0.2),var(--red));}
+.proc{text-align:center;padding:0 16px;position:relative;z-index:1;}
+.proc-n{width:72px;height:72px;margin:0 auto 16px;background:var(--bg-card);border:2px solid var(--red);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--fd);font-size:26px;font-weight:800;color:var(--red);}
+.proc h4{font-size:14px;font-weight:700;margin-bottom:6px;}
+.proc p{font-size:13px;color:var(--tx-3);line-height:1.4;}
+@media(max-width:768px){.plan-grid{grid-template-columns:1fr;}.process-row{grid-template-columns:repeat(2,1fr);gap:32px;}.process-row::before{display:none;}}
+@media(max-width:480px){.process-row{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+<nav class="nav" id="nav"><div class="nav-inner"><a href="index.html" class="nav-logo"><svg viewBox="0 0 40 32" fill="none"><path d="M20 0L40 12L20 24L0 12Z" fill="#C8102E" opacity=".9"/><path d="M20 8L40 20L20 32L0 20Z" fill="#C8102E" opacity=".45"/></svg><span class="nav-logo-text">CITROËN <span>L'EFFORT</span></span></a><div class="nav-links"><a href="index.html">Inicio</a><a href="modelos.html">Modelos</a><a href="financiacion.html" class="active">Financiación</a><a href="usado.html">Tu usado</a><a href="nosotros.html">Nosotros</a><a href="contacto.html">Contacto</a><a href="https://wa.me/542234491191?text=Hola!%20Quiero%20simular%20la%20cuota%20de%20un%200km" class="nav-wa" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>WhatsApp</a></div><button class="nav-toggle" id="navToggle" aria-label="Menú"><span></span><span></span><span></span></button></div></nav>
+<div class="mobile-menu" id="mobileMenu"><a href="index.html">Inicio</a><a href="modelos.html">Modelos</a><a href="financiacion.html" class="active">Financiación</a><a href="usado.html">Tu usado</a><a href="nosotros.html">Nosotros</a><a href="contacto.html">Contacto</a></div>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Inicio</a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg><span>Financiación</span></div>
+    <div class="section-label">Planes oficiales Citroën</div>
+    <h1 class="section-title">Financiá tu 0KM<br>con la <em>cuota que necesitás</em></h1>
+    <p class="section-sub">Planes oficiales con aprobación rápida. Sin vueltas, sin letra chica. Te asesoramos para encontrar la mejor opción.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="plan-grid">
+      <div class="plan-card rv">
+        <div class="plan-badge">Tasa 0%</div>
+        <h3>Plan Cuotas Fijas</h3>
+        <p>Hasta 18 cuotas fijas en pesos con tasa 0%. Ideal para quienes buscan previsibilidad.</p>
+        <div class="plan-features">
+          <div class="plan-feat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg><span>Hasta $15.000.000 financiables</span></div>
+          <div class="plan-feat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg><span>18 cuotas fijas en pesos</span></div>
+          <div class="plan-feat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg><span>Aprobación en 24-48 hs</span></div>
+        </div>
+        <a href="https://wa.me/542234491191?text=Hola!%20Quiero%20info%20sobre%20el%20plan%20de%20cuotas%20fijas%20con%20tasa%200%25" class="btn-red" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>Simular financiación</a>
+      </div>
+      <div class="plan-card featured rv" style="transition-delay:.1s">
+        <div class="plan-badge">Recomendado</div>
+        <h3>Crédito UVA</h3>
+        <p>Mayor financiación con cuotas accesibles. Hasta 36 meses para llegar a tu 0KM.</p>
+        <div class="plan-features">
+          <div class="plan-feat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg><span>Hasta $26.000.000 financiables</span></div>
+          <div class="plan-feat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg><span>24 meses (5,9%) o 36 meses (14,9%)</span></div>
+          <div class="plan-feat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg><span>Cuotas bajas desde el inicio</span></div>
+        </div>
+        <a href="https://wa.me/542234491191?text=Hola!%20Quiero%20info%20sobre%20el%20crédito%20UVA%20para%20un%200km" class="btn-red" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>Simular financiación</a>
+      </div>
+      <div class="plan-card rv" style="transition-delay:.2s">
+        <div class="plan-badge">Plan de ahorro</div>
+        <h3>AutoAhorro</h3>
+        <p>El plan de ahorro oficial Citroën. Pagás cuotas mensuales y accedés a tu 0KM por sorteo o licitación.</p>
+        <div class="plan-features">
+          <div class="plan-feat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg><span>Sin requisitos bancarios</span></div>
+          <div class="plan-feat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg><span>Cuotas accesibles</span></div>
+          <div class="plan-feat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg><span>Sorteo o licitación mensual</span></div>
+        </div>
+        <a href="https://wa.me/542234491191?text=Hola!%20Quiero%20info%20sobre%20el%20Plan%20de%20Ahorro%20Citroën" class="btn-red" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>Solicitar información</a>
+      </div>
+    </div>
+    <div class="section-header center rv"><div class="section-label">¿Cómo funciona?</div><h2 class="section-title">Tu 0KM en <em>4 pasos</em></h2><p class="section-sub">Así de simple. Sin burocracia.</p></div>
+    <div class="process-row">
+      <div class="proc rv"><div class="proc-n">1</div><h4>Elegí tu modelo</h4><p>Explorá el catálogo y elegí el Citroën que más te guste</p></div>
+      <div class="proc rv" style="transition-delay:.1s"><div class="proc-n">2</div><h4>Te asesoramos</h4><p>Un especialista te contacta por WhatsApp para resolver dudas</p></div>
+      <div class="proc rv" style="transition-delay:.2s"><div class="proc-n">3</div><h4>Financiá</h4><p>Armamos el plan que se ajuste a tu presupuesto</p></div>
+      <div class="proc rv" style="transition-delay:.3s"><div class="proc-n">4</div><h4>Te lo llevás</h4><p>Entrega rápida con toda la documentación lista</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="cta-banner section-alt"><div class="container"><div class="cta-inner rv"><div class="section-label" style="justify-content:center">Empezá ahora</div><h2>¿Querés saber tu <em>cuota</em>?</h2><p>Escribinos por WhatsApp con el modelo que te interesa y te armamos una simulación personalizada al instante.</p><a href="https://wa.me/542234491191?text=Hola!%20Quiero%20simular%20la%20cuota%20de%20un%200km.%20¿Me%20pueden%20asesorar?" class="btn-wa" target="_blank" style="padding:18px 40px;font-size:16px;"><svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>Simular mi financiación</a></div></div></div>
+
+<footer class="footer"><div class="container"><div class="footer-grid"><div class="footer-brand"><h3>CITROËN <span>L'EFFORT</span></h3><p>Concesionario Oficial Citroën en Mar del Plata y Costa Atlántica.</p><div class="footer-social"><a href="https://www.instagram.com/citroenleffortmdq/" target="_blank" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/Citroenleffortmdq/" target="_blank" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a></div></div><div class="footer-col"><h4>Secciones</h4><ul><li><a href="modelos.html">Modelos 0KM</a></li><li><a href="financiacion.html">Financiación</a></li><li><a href="usado.html">Tomamos tu usado</a></li><li><a href="nosotros.html">Sobre nosotros</a></li><li><a href="contacto.html">Contacto</a></li></ul></div><div class="footer-col"><h4>Contacto</h4><div class="footer-contact-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.12.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0122 16.92z"/></svg><span>(0223) 449-1191</span></div><div class="footer-contact-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Av. Constitución 7656<br>Mar del Plata, BA</span></div></div><div class="footer-col"><h4>Horarios</h4><div class="footer-contact-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span>Lun a Vie: 09 – 18 hs<br>Sáb: 09 – 13 hs<br>Dom: Cerrado</span></div></div></div><div class="footer-bottom"><p>&copy; 2026 Citroën L'effort · Concesionario Oficial</p><p><a href="https://citroenleffort.com.ar" target="_blank" style="color:var(--tx-3)">citroenleffort.com.ar</a></p></div></div></footer>
+<a href="https://wa.me/542234491191?text=Hola!%20Quiero%20simular%20la%20cuota%20de%20un%200km" class="float-wa" target="_blank" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+<script>document.querySelectorAll('.rv').forEach(el=>{new IntersectionObserver(([e])=>{if(e.isIntersecting)el.classList.add('v')},{threshold:.1,rootMargin:'0px 0px -40px 0px'}).observe(el)});const nav=document.getElementById('nav');window.addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>60));const tog=document.getElementById('navToggle'),mm=document.getElementById('mobileMenu');tog.addEventListener('click',()=>{tog.classList.toggle('active');mm.classList.toggle('active');document.body.style.overflow=mm.classList.contains('active')?'hidden':'';});</script>
+</body>
+</html>
